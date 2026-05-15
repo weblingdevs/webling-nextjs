@@ -1,0 +1,159 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 9rem 2.5rem 5rem;
+  position: relative;
+  overflow: hidden;
+}
+.grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(10,10,15,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10,10,15,0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+  pointer-events: none;
+}
+.orb1 {
+  position: absolute;
+  top: -8%; right: -4%;
+  width: 700px; height: 700px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0,200,150,0.13) 0%, transparent 68%);
+  pointer-events: none;
+}
+.orb2 {
+  position: absolute;
+  bottom: 5%; left: -8%;
+  width: 480px; height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,168,76,0.09) 0%, transparent 68%);
+  pointer-events: none;
+}
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(0,200,150,0.1);
+  border: 1px solid rgba(0,200,150,0.28);
+  border-radius: 100px;
+  padding: 0.4rem 1.1rem;
+  margin-bottom: 2.2rem;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+.name {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(3.2rem, 9vw, 7.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.6rem;
+  font-weight: 400;
+}
+.nameFirst { display: block; }
+.nameLast { display: block; }
+.nameDot { color: var(--accent); }
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+.roleText {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+  font-size: clamp(1.1rem, 2.8vw, 1.7rem);
+  color: var(--muted);
+  font-weight: 400;
+}
+.locBadge {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.07em;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.28rem 0.8rem;
+  border-radius: 4px;
+}
+.summary {
+  max-width: 580px;
+  line-height: 1.78;
+  color: var(--muted);
+  font-size: 0.97rem;
+  margin-bottom: 3rem;
+}
+.ctas {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 5rem;
+}
+.stats {
+  display: flex;
+  gap: 3.5rem;
+  border-top: 1px solid var(--border);
+  padding-top: 2.2rem;
+  flex-wrap: wrap;
+}
+.stat {}
+.statVal {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.2rem;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin-bottom: 0.3rem;
+}
+.statAccent { color: var(--accent); }
+.statLabel {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.65rem;
+  color: var(--muted);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.scrollIndicator {
+  position: absolute;
+  bottom: 2.5rem;
+  right: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+.scrollText {
+  writing-mode: vertical-rl;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.scrollLine {
+  width: 1.5px;
+  height: 44px;
+  background: linear-gradient(to bottom, var(--accent), transparent);
+}
+@media (max-width: 600px) {
+  .hero { padding: 8rem 1.5rem 4rem; }
+  .stats { gap: 2rem; }
+  .scrollIndicator { display: none; }
+}
